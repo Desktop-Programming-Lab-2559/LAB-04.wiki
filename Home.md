@@ -30,7 +30,7 @@
 
 ![](https://github.com/Desktop-Programming-Lab-2559/LAB-04/blob/master/imgs/P3.png)
  
- *สั่ง Run โปรแกรม เพื่อดูผลการทดลอง 
+ * สั่ง Run โปรแกรม เพื่อดูผลการทดลอง 
 
 ####บันทึกผลการทดลอง
 <hr>
@@ -43,7 +43,7 @@
 
 ![](https://github.com/Desktop-Programming-Lab-2559/LAB-04/blob/master/imgs/P4.png)
 
-สั่ง Run โปรแกรมและบันทึกผลที่ได้จากการรันโปรแกรม
+ * สั่ง Run โปรแกรมและบันทึกผลที่ได้จากการรันโปรแกรม
 <hr>
 <hr>
 <hr>
@@ -67,7 +67,7 @@
 
 ![](https://github.com/Desktop-Programming-Lab-2559/LAB-04/blob/master/imgs/P5.png)
 
-สั่ง Run โปรแกรม เพื่อดูผลการทดลอง 
+ * สั่ง Run โปรแกรม เพื่อดูผลการทดลอง 
 
 บันทึกผลที่ได้จากการรันโปรแกรม
 <hr>
@@ -80,7 +80,7 @@
 
 ![](https://github.com/Desktop-Programming-Lab-2559/LAB-04/blob/master/imgs/P6.png)
 
-สั่ง Run โปรแกรมและบันทึกผลที่ได้จากการรันโปรแกรม
+ * สั่ง Run โปรแกรมและบันทึกผลที่ได้จากการรันโปรแกรม
 <hr>
 <hr>
 <hr>
