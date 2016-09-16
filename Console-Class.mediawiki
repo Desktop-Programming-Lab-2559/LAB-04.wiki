@@ -1,6 +1,8 @@
 =Console Class=
 
 ==Methods ที่ใช้บ่อย==
+อ้างอิงจาก : [[Console Class| https://msdn.microsoft.com/en-us/library/system.console(v=vs.110).aspx#Streams]]
+
 ===Read()===
 {| class="wikitable"  
 |-
